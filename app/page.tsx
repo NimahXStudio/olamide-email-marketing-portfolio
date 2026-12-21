@@ -90,7 +90,7 @@ export default function Home() {
     </section>
 
     <section className="brand-marquee" aria-label="Brands and projects">
-      <div className="marquee-heading">BRANDS & PROJECTS / A FEW WORLDS I’VE WORKED ON</div>
+      <div className="marquee-heading">SELECTED BRANDS & PROJECTS / EMAIL, E-COMMERCE & DIGITAL EXPERIENCES</div>
       <div className="marquee-window"><div className="marquee-track">
         <div className="marquee-set"><span>STUDIO NOMA</span><i>✳</i><span>YOLO FASHION</span><i>✳</i><span>CAAVIRO</span><i>✳</i><span>ATV ADVENTURE</span><i>✳</i><span>KLAVIYO</span><i>✳</i><span>SHOPIFY</span><i>✳</i></div>
         <div className="marquee-set" aria-hidden="true"><span>STUDIO NOMA</span><i>✳</i><span>YOLO FASHION</span><i>✳</i><span>CAAVIRO</span><i>✳</i><span>ATV ADVENTURE</span><i>✳</i><span>KLAVIYO</span><i>✳</i><span>SHOPIFY</span><i>✳</i></div>
