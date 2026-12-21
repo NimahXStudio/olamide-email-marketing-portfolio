@@ -22,6 +22,7 @@ const yolo: WorkItem[] = [
 const sites = [
   { name: "YOLO Fashion", type: "E-COMMERCE WEBSITE", image: "/images/YOLO-Fashion-Landing-page.png", href: "https://yolo-fashion-landing-page.vercel.app/", description: "A streetwear storefront concept shaped around product discovery, a clear shopping path and a bold visual identity." },
   { name: "Caaviro", type: "E-COMMERCE STOREFRONT", image: "/images/Caaviro%20.jpg", href: "https://shopcaaviro.lovable.app/#shop", description: "A storefront experience focused on presenting products clearly and making the shop easy to explore." },
+  { name: "ATV Adventure 2026", type: "WAITLIST LANDING PAGE", image: "/images/ATV%20Adventure%202026.jpg", href: "https://ride-on-waitlist.lovable.app", description: "A landing page for an ATV adventure experience, built to introduce the offer and guide visitors towards joining the waitlist." },
 ];
 
 export default function Home() {
