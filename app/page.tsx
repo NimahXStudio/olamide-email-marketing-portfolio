@@ -89,6 +89,14 @@ export default function Home() {
       <div className="hero-bottom"><span>01 — STRATEGY</span><span>02 — CREATIVE</span><span>03 — CUSTOMER JOURNEYS</span><span>04 — EXECUTION</span></div>
     </section>
 
+    <section className="brand-marquee" aria-label="Brands and projects">
+      <div className="marquee-heading">BRANDS & PROJECTS / A FEW WORLDS I’VE WORKED ON</div>
+      <div className="marquee-window"><div className="marquee-track">
+        <div className="marquee-set"><span>STUDIO NOMA</span><i>✳</i><span>YOLO FASHION</span><i>✳</i><span>CAAVIRO</span><i>✳</i><span>ATV ADVENTURE</span><i>✳</i><span>KLAVIYO</span><i>✳</i><span>SHOPIFY</span><i>✳</i></div>
+        <div className="marquee-set" aria-hidden="true"><span>STUDIO NOMA</span><i>✳</i><span>YOLO FASHION</span><i>✳</i><span>CAAVIRO</span><i>✳</i><span>ATV ADVENTURE</span><i>✳</i><span>KLAVIYO</span><i>✳</i><span>SHOPIFY</span><i>✳</i></div>
+      </div></div>
+    </section>
+
     <section className="intro-strip"><div className="shell intro-inner"><span className="eyebrow">A THOUGHTFUL APPROACH</span><p>Good email marketing is not just about what gets sent. It is about <em>what the customer experiences</em> before, during and after the click.</p></div></section>
 
     <section className="work-section shell" id="work">
