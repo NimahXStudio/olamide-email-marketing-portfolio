@@ -10,8 +10,8 @@ export default function Home() {
   return <main>
     <header className="nav wrap">
       <a className="wordmark" href="#top">OS<span>.</span></a>
-      <nav><a href="#approach">Approach</a><a href="#work">Selected work</a><a href="#about">About</a><a className="nav-cta" href="mailto:Salauolami179@gmail.com">Let’s talk <ArrowUpRight size={15}/></a></nav>
-      <a className="mobile-mail" href="mailto:Salauolami179@gmail.com" aria-label="Email Olamide"><Mail size={19}/></a>
+      <nav><a href="#approach">Approach</a><a href="#work">Selected work</a><a href="#about">About</a><a className="nav-cta" href="mailto:Salauolamide179@gmail.com">Let’s talk <ArrowUpRight size={15}/></a></nav>
+      <a className="mobile-mail" href="mailto:Salauolamide179@gmail.com" aria-label="Email Olamide"><Mail size={19}/></a>
     </header>
 
     <section className="hero wrap" id="top">
@@ -50,7 +50,7 @@ export default function Home() {
 
     <section className="automation"><div className="wrap automation-inner"><div><span className="eyebrow">04 / HOW I WORK</span><h2>Make the process<br/><em>visible.</em></h2></div><div><div className="workflow-art"><div className="flow-node">Understand<span>01</span></div><div className="flow-line"/><div className="flow-node">Plan<span>02</span></div><div className="flow-line"/><div className="flow-node">Build<span>03</span></div><div className="flow-line"/><div className="flow-node">Review<span>04</span></div></div><p>I use visual workflows to organise tasks, clarify dependencies and make the next step easier to see.</p><a className="light-link" href="https://miro.com/app/board/uXjVEBD3oRQ=/?share_link_id=569920312898" target="_blank" rel="noreferrer">Explore my Miro automation board <ArrowUpRight size={16}/></a></div></div></section>
 
-    <section className="contact wrap"><span className="eyebrow">HAVE A PROJECT IN MIND?</span><h2>Let’s make<br/><em>it connect.</em></h2><a className="contact-link" href="mailto:Salauolami179@gmail.com">Start a conversation <ArrowUpRight/></a><p>Open to remote opportunities and collaborations.</p></section>
+    <section className="contact wrap"><span className="eyebrow">HAVE A PROJECT IN MIND?</span><h2>Let’s make<br/><em>it connect.</em></h2><a className="contact-link" href="mailto:Salauolamide179@gmail.com">Start a conversation <ArrowUpRight/></a><p>Open to remote opportunities and collaborations.</p></section>
     <footer className="footer wrap"><a className="wordmark" href="#top">OS<span>.</span></a><span>OLAMIDE SALAU · EMAIL MARKETING & AUTOMATION</span><a href="#top">BACK TO TOP ↑</a></footer>
   </main>;
 }
