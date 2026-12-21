@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { ArrowDown, ArrowUpRight, ArrowRight, Mail, Workflow, X, ExternalLink, Copy, Check, Menu, Sparkles, MoveUpRight } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Mail, Workflow, X, ExternalLink, Copy, Check, Menu, Sparkles } from "lucide-react";
 
 type WorkItem = { src: string; title: string; label: string; note: string };
 
