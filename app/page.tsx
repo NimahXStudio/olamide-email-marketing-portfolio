@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect } from "react";
 import { ArrowDownRight, ArrowUpRight, ArrowRight, Mail, Workflow, ShoppingBag, ChartNoAxesCombined, Menu } from "lucide-react";
 
 const projects = [
@@ -7,6 +10,31 @@ const projects = [
 ];
 
 export default function Home() {
+  useEffect(() => {
+    const targets = document.querySelectorAll("section, .project, .services article, .intro-inner p, .about-grid > *, .workflow-art, .contact-link");
+    targets.forEach((node, index) => {
+      node.setAttribute("data-reveal", "");
+      node.setAttribute("data-reveal-delay", String((index % 4) * 90));
+    });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.14, rootMargin: "0px 0px -35px 0px" });
+    targets.forEach((node) => observer.observe(node));
+    const progress = document.createElement("div");
+    progress.className = "scroll-progress";
+    progress.setAttribute("aria-hidden", "true");
+    document.body.appendChild(progress);
+    const update = () => { const max = document.documentElement.scrollHeight - window.innerHeight; progress.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`; };
+    window.addEventListener("scroll", update, { passive: true }); update();
+    const move = (event: PointerEvent) => {
+      document.documentElement.style.setProperty("--pointer-x", event.clientX + "px");
+      document.documentElement.style.setProperty("--pointer-y", event.clientY + "px");
+    };
+    window.addEventListener("pointermove", move, { passive: true });
+    return () => { observer.disconnect(); window.removeEventListener("scroll", update); window.removeEventListener("pointermove", move); progress.remove(); };
+  }, []);
   return <main>
     <header className="nav wrap">
       <a className="wordmark" href="#top">OS<span>.</span></a>
